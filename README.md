@@ -65,7 +65,8 @@ not an electric guitar.
 
 
 ## Screenshots
-<img width="624" height="357" alt="Circuit Diagram" src="https://github.com/user-attachments/assets/408f73f6-667f-4135-a08b-de869558551e" />
+<p align="center">
+<img width="624" height="357" alt="Circuit Diagram" src="https://github.com/user-attachments/assets/408f73f6-667f-4135-a08b-de869558551e" /></p>
 
 
 ## Limitations and Future Improvements
